@@ -1,6 +1,5 @@
 plugins {
     java
-    id("com.gradleup.shadow") version "9.3.1"
 }
 
 group = property("pluginGroup").toString()
@@ -10,14 +9,15 @@ repositories {
     mavenCentral()
     maven("https://repo.papermc.io/repository/maven-public/")
     maven("https://repo.extendedclip.com/content/repositories/placeholderapi/")
-    maven("https://repo.opencollab.dev/main/")
+    maven("https://repo.opencollab.dev/maven-releases/")
+    maven("https://repo.opencollab.dev/maven-snapshots/")
 }
 
 dependencies {
     compileOnly("io.papermc.paper:paper-api:${property("paperApiVersion")}")
     compileOnly("me.clip:placeholderapi:${property("placeholderApiVersion")}")
     compileOnly("org.geysermc.floodgate:api:${property("floodgateApiVersion")}")
-    implementation("com.zaxxer:HikariCP:${property("hikariVersion")}")
+    compileOnly("com.zaxxer:HikariCP:${property("hikariVersion")}")
 }
 
 tasks {
@@ -35,14 +35,8 @@ tasks {
         }
     }
 
-    shadowJar {
+    jar {
         archiveBaseName.set("AdvancedPlaytime")
         archiveClassifier.set("")
-        relocate("com.zaxxer.hikari", "id.advancedplaytime.libs.hikari")
-        minimize()
-    }
-
-    build {
-        dependsOn(shadowJar)
     }
 }
