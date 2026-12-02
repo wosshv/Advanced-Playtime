@@ -31,11 +31,3 @@ Modern, lightweight, Playtime tracking and rewards plugin for **Paper** and **Fo
 | `/playtime afk [player]` | `advancedplaytime.admin.afk` | Check player AFK status |
 | `/playtime migrate <yaml\|sqlite\|mysql>` | `advancedplaytime.admin.migrate` | Migrate storage backend |
 | `/playtime reload` | `advancedplaytime.admin.reload` | Reload plugin configuration |
-
-## Building
-
-```bash
-./gradlew build
-```
-
-The compiled JAR is generated in `build/libs/AdvancedPlaytime-1.0.0.jar`.
