@@ -1,0 +1,140 @@
+# =====================================================================
+# Advanced Playtime - Bahasa Indonesia (lang/id_ID.yml)
+# Documentation & Wiki: https://github.com/wosshv/Advanced-Playtime/wiki
+# =====================================================================
+
+prefix: '<aqua><bold>Playtime</bold> <dark_gray>» <reset>'
+
+general:
+  no-permission: '<red>Anda tidak memiliki izin untuk menjalankan perintah ini.'
+  player-only: '<red>Perintah ini hanya dapat digunakan oleh pemain.'
+  player-not-found: '<red>Pemain <white>{player}</white> tidak ditemukan.'
+  invalid-time: '<red>Format waktu tidak valid! Contoh: <white>30m</white>, <white>2h30m</white>, <white>1d</white>.'
+  unknown-subcommand: '<red>Sub-perintah tidak dikenal. Ketik <white>/playtime help</white> untuk bantuan.'
+  reloaded: '<green>Seluruh konfigurasi, hadiah, GUI, dan bahasa berhasil dimuat ulang.'
+
+time:
+  days: 'h'
+  hours: 'j'
+  minutes: 'm'
+  seconds: 'd'
+
+playtime:
+  check-self:
+    - '<dark_gray>----------------------------------------'
+    - '<aqua><bold>Statistik Playtime Anda</bold>'
+    - '<gray>Total Bermain: <white>{total}'
+    - '<gray>Sesi Saat Ini: <aqua>{session}'
+    - '<gray>Hari Ini: <green>{daily}'
+    - '<gray>Minggu Ini: <yellow>{weekly}'
+    - '<gray>Peringkat Server: <gold>#{rank}'
+    - '<gray>Status AFK: {afk_status}'
+    - '<dark_gray>----------------------------------------'
+  check-other:
+    - '<dark_gray>----------------------------------------'
+    - '<aqua><bold>Statistik Playtime</bold> <dark_gray>| <white>{player}'
+    - '<gray>Total Bermain: <white>{total}'
+    - '<gray>Sesi Saat Ini: <aqua>{session}'
+    - '<gray>Hari Ini: <green>{daily}'
+    - '<gray>Minggu Ini: <yellow>{weekly}'
+    - '<gray>Peringkat Server: <gold>#{rank}'
+    - '<dark_gray>----------------------------------------'
+
+afk:
+  entered: '<yellow>Anda terdeteksi AFK. Penghitungan playtime dijeda sementara.'
+  returned: '<green>Selamat datang kembali! Penghitungan playtime dilanjutkan.'
+  status-yes: '<red>AFK'
+  status-no: '<green>Aktif'
+  check-info: '<gray>Status AFK <white>{player}</white>: {afk_status}'
+
+reward:
+  claimed: '<green>Berhasil mengklaim <white>{reward}</white>!'
+  claimed-all: '<green>Berhasil mengklaim <white>{count}</white> hadiah sekaligus!'
+  none-claimable: '<yellow>Belum ada hadiah yang siap diklaim saat ini.'
+  not-found: '<red>Hadiah dengan ID <white>{id}</white> tidak ditemukan.'
+  locked: '<red>Hadiah ini masih terkunci. Sisa waktu: <white>{remaining}</white>.'
+  already-claimed: '<yellow>Anda sudah mengklaim hadiah ini.'
+  no-reward-permission: '<red>Anda tidak memiliki izin untuk mengklaim hadiah ini.'
+  unlocked-notify: '<green>Hadiah <white>{reward}</white> kini siap diklaim! Gunakan <aqua>/playtime reward</aqua>.'
+  target-label: '<gray>Syarat: <white>{time}'
+  progress-label: '<gray>Progres: {bar} <white>{percent}%'
+  remaining-label: '<gray>Sisa Waktu: <yellow>{time}'
+  available-label: '<gray>Tersedia: <green>{count}x'
+  status-claimable: '<green><bold>[SIAP DIKLAIM]</bold>'
+  status-claimed: '<gray><bold>[SUDAH DIKLAIM]</bold>'
+  status-locked: '<red><bold>[TERKUNCI]</bold>'
+
+admin:
+  set: '<green>Playtime <white>{player}</white> diatur menjadi <aqua>{time}</aqua>.'
+  add: '<green>Menambahkan <aqua>{amount}</aqua> ke <white>{player}</white> (Total: <white>{total}</white>).'
+  remove: '<green>Mengurangi <aqua>{amount}</aqua> dari <white>{player}</white> (Total: <white>{total}</white>).'
+  reset-player: '<green>Data playtime dan hadiah milik <white>{player}</white> telah direset.'
+  reset-all-confirm: '<red>Peringatan! Ketik <white>/playtime reset all confirm</white> untuk mereset SEMUA data.'
+  reset-all-done: '<green>Seluruh data playtime pemain telah berhasil direset.'
+  migrate-started: '<yellow>Memulai migrasi data ke <white>{target}</white>...'
+  migrate-done: '<green>Migrasi selesai! <white>{count}</white> data dipindahkan ke <white>{target}</white>.'
+  migrate-same: '<red>Server sudah menggunakan tipe storage <white>{target}</white>.'
+  migrate-failed: '<red>Migrasi gagal: <white>{error}</white>'
+  editor-created: '<green>Berhasil membuat hadiah baru <white>{id}</white>.'
+  editor-deleted: '<red>Hadiah <white>{id}</white> telah dihapus.'
+  editor-updated: '<green>Hadiah <white>{id}</white> berhasil diperbarui.'
+  editor-items-saved: '<green>Menyimpan <white>{count}</white> item untuk hadiah <white>{id}</white>.'
+  editor-cancelled: '<yellow>Input dibatalkan. Membuka kembali editor...'
+  editor-prompt-name: '<yellow>Ketik nama tampilan baru di chat (mendukung MiniMessage). Ketik <white>cancel</white> untuk batal.'
+  editor-prompt-time: '<yellow>Ketik syarat waktu (contoh: <white>15m</white>, <white>2h</white>, <white>1d</white>). Ketik <white>cancel</white> untuk batal.'
+  editor-prompt-icon: '<yellow>Ketik nama material Minecraft (contoh: <white>DIAMOND</white>). Ketik <white>cancel</white> untuk batal.'
+  editor-prompt-permission: '<yellow>Ketik permission node (contoh: <white>vip.reward</white>). Ketik <white>cancel</white> untuk batal.'
+  editor-prompt-broadcast: '<yellow>Ketik pesan pengumuman ({player}, {reward}). Ketik <white>cancel</white> untuk batal.'
+  editor-prompt-lore: '<yellow>Ketik baris lore di chat (mendukung MiniMessage). Ketik <white>cancel</white> untuk batal.'
+  editor-prompt-command: '<yellow>Ketik perintah console tanpa garis miring (contoh: <white>give {player} diamond 1</white>). Ketik <white>cancel</white> untuk batal.'
+  editor-prompt-create: '<yellow>Ketik ID hadiah baru (huruf, angka, underscore). Ketik <white>cancel</white> untuk batal.'
+  editor-invalid-material: '<red>Nama material tidak valid: <white>{value}</white>.'
+  editor-id-exists: '<red>Hadiah dengan ID <white>{id}</white> sudah ada.'
+
+leaderboard:
+  header: '<gold><bold>Top Playtime</bold> <dark_gray>| <gray>Hal. {page}/{max_page}'
+  entry: '<gold>#{rank} <white>{player} <dark_gray>- <aqua>{time}'
+  empty: '<gray>Belum ada data peringkat playtime.'
+
+gui:
+  profile-name: '<aqua><bold>Profil Anda</bold>'
+  profile-lore:
+    - '<gray>Total Bermain: <white>{total}'
+    - '<gray>Sesi Ini: <aqua>{session}'
+    - '<gray>Hari Ini: <green>{daily}'
+    - '<gray>Minggu Ini: <yellow>{weekly}'
+    - '<gray>Peringkat: <gold>#{rank}'
+    - '<gray>Status: {afk_status}'
+    - ''
+    - '<gray>Hadiah Siap Klaim: <green>{claimable}'
+    - '<yellow>Klik untuk tampilkan di chat'
+  leaderboard-button-name: '<gold><bold>Top Playtime</bold>'
+  leaderboard-button-lore:
+    - '<gray>Lihat pemain paling aktif'
+    - '<gray>di seluruh server.'
+    - ''
+    - '<gray>Peringkat Anda: <gold>#{rank}'
+    - '<yellow>Klik untuk membuka'
+  claim-all-name: '<green><bold>Klaim Semua Hadiah</bold>'
+  claim-all-lore:
+    - '<gray>Tersedia: <green>{claimable} hadiah'
+    - '<yellow>Klik untuk klaim sekaligus'
+  back-button: '<yellow>« Kembali'
+  close-button: '<red>Tutup Menu'
+  prev-page: '<aqua>« Halaman Sebelumnya'
+  next-page: '<aqua>Halaman Berikutnya »'
+
+help:
+  header: '<aqua><bold>Advanced Playtime</bold> <dark_gray>| <gray>Daftar Perintah'
+  entries:
+    - '<aqua>/playtime gui <dark_gray>- <gray>Membuka menu hadiah playtime'
+    - '<aqua>/playtime reward <dark_gray>- <gray>Membuka menu hadiah atau klaim lewat command'
+    - '<aqua>/playtime check [player] <dark_gray>- <gray>Melihat statistik waktu bermain'
+    - '<aqua>/playtime top [page] <dark_gray>- <gray>Melihat papan peringkat Top Playtime'
+  admin-entries:
+    - '<red>/playtime editor <dark_gray>- <gray>Membuka GUI Editor hadiah interaktif'
+    - '<red>/playtime set|add|remove <player> <waktu> <dark_gray>- <gray>Kelola waktu pemain'
+    - '<red>/playtime reset <player|all> <dark_gray>- <gray>Reset data playtime pemain'
+    - '<red>/playtime afk [player] <dark_gray>- <gray>Cek status AFK pemain'
+    - '<red>/playtime migrate <yaml|sqlite|mysql> <dark_gray>- <gray>Migrasi database'
+    - '<red>/playtime reload <dark_gray>- <gray>Muat ulang konfigurasi plugin'

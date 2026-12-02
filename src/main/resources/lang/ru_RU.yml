@@ -1,0 +1,140 @@
+# =====================================================================
+# Advanced Playtime - Russian (Russia) (lang/ru_RU.yml)
+# Documentation & Wiki: https://github.com/wosshv/Advanced-Playtime/wiki
+# =====================================================================
+
+prefix: '<aqua><bold>Playtime</bold> <dark_gray>» <reset>'
+
+general:
+  no-permission: '<red>У вас нет прав для использования этой команды.'
+  player-only: '<red>Эту команду может выполнить только игрок.'
+  player-not-found: '<red>Игрок <white>{player}</white> не найден.'
+  invalid-time: '<red>Неверный формат времени! Примеры: <white>30m</white>, <white>2h30m</white>, <white>1d</white>.'
+  unknown-subcommand: '<red>Неизвестная подкоманда. Введите <white>/playtime help</white>.'
+  reloaded: '<green>Все конфигурации, награды, меню и языки перезагружены.'
+
+time:
+  days: 'д'
+  hours: 'ч'
+  minutes: 'м'
+  seconds: 'с'
+
+playtime:
+  check-self:
+    - '<dark_gray>----------------------------------------'
+    - '<aqua><bold>Ваша статистика времени</bold>'
+    - '<gray>Всего в игре: <white>{total}'
+    - '<gray>Текущая сессия: <aqua>{session}'
+    - '<gray>Сегодня: <green>{daily}'
+    - '<gray>За неделю: <yellow>{weekly}'
+    - '<gray>Место в топе: <gold>#{rank}'
+    - '<gray>Статус AFK: {afk_status}'
+    - '<dark_gray>----------------------------------------'
+  check-other:
+    - '<dark_gray>----------------------------------------'
+    - '<aqua><bold>Статистика времени</bold> <dark_gray>| <white>{player}'
+    - '<gray>Всего в игре: <white>{total}'
+    - '<gray>Текущая сессия: <aqua>{session}'
+    - '<gray>Сегодня: <green>{daily}'
+    - '<gray>За неделю: <yellow>{weekly}'
+    - '<gray>Место в топе: <gold>#{rank}'
+    - '<dark_gray>----------------------------------------'
+
+afk:
+  entered: '<yellow>Вы перешли в режим AFK. Учет времени приостановлен.'
+  returned: '<green>С возвращением! Учет времени возобновлен.'
+  status-yes: '<red>AFK'
+  status-no: '<green>Активен'
+  check-info: '<gray>Статус AFK игрока <white>{player}</white>: {afk_status}'
+
+reward:
+  claimed: '<green>Вы успешно получили награду <white>{reward}</white>!'
+  claimed-all: '<green>Вы получили <white>{count}</white> наград(ы)!'
+  none-claimable: '<yellow>Сейчас нет доступных наград.'
+  not-found: '<red>Награда с ID <white>{id}</white> не найдена.'
+  locked: '<red>Награда закрыта. Осталось времени: <white>{remaining}</white>.'
+  already-claimed: '<yellow>Вы уже получили эту награду.'
+  no-reward-permission: '<red>У вас нет прав для получения этой награды.'
+  unlocked-notify: '<green>Награда <white>{reward}</white> готова! Введите <aqua>/playtime reward</aqua>.'
+  target-label: '<gray>Требуется: <white>{time}'
+  progress-label: '<gray>Прогресс: {bar} <white>{percent}%'
+  remaining-label: '<gray>Осталось: <yellow>{time}'
+  available-label: '<gray>Доступно: <green>{count}x'
+  status-claimable: '<green><bold>[ГОТОВО К ПОЛУЧЕНИЮ]</bold>'
+  status-claimed: '<gray><bold>[ПОЛУЧЕНО]</bold>'
+  status-locked: '<red><bold>[ЗАКРЫТО]</bold>'
+
+admin:
+  set: '<green>Время игрока <white>{player}</white> установлено на <aqua>{time}</aqua>.'
+  add: '<green>Добавлено <aqua>{amount}</aqua> игроку <white>{player}</white> (Всего: <white>{total}</white>).'
+  remove: '<green>Снято <aqua>{amount}</aqua> у игрока <white>{player}</white> (Всего: <white>{total}</white>).'
+  reset-player: '<green>Данные игрока <white>{player}</white> сброшены.'
+  reset-all-confirm: '<red>Внимание! Введите <white>/playtime reset all confirm</white> для сброса ВСЕХ данных.'
+  reset-all-done: '<green>Все данные игроков успешно очищены.'
+  migrate-started: '<yellow>Начинаем миграцию данных в <white>{target}</white>...'
+  migrate-done: '<green>Миграция завершена! Перенесено <white>{count}</white> записей в <white>{target}</white>.'
+  migrate-same: '<red>Сервер уже использует хранилище <white>{target}</white>.'
+  migrate-failed: '<red>Ошибка миграции: <white>{error}</white>'
+  editor-created: '<green>Создана новая награда: <white>{id}</white>.'
+  editor-deleted: '<red>Удалена награда: <white>{id}</white>.'
+  editor-updated: '<green>Обновлена награда: <white>{id}</white>.'
+  editor-items-saved: '<green>Сохранено <white>{count}</white> предмет(ов) для <white>{id}</white>.'
+  editor-cancelled: '<yellow>Ввод отменен. Открываем редактор...'
+  editor-prompt-name: '<yellow>Введите новое название в чат. Введите <white>cancel</white> для отмены.'
+  editor-prompt-time: '<yellow>Введите нужное время (напр. <white>15m</white>, <white>2h</white>). Введите <white>cancel</white> для отмены.'
+  editor-prompt-icon: '<yellow>Введите материал Minecraft (напр. <white>DIAMOND</white>). Введите <white>cancel</white> для отмены.'
+  editor-prompt-permission: '<yellow>Введите право доступа. Введите <white>cancel</white> для отмены.'
+  editor-prompt-broadcast: '<yellow>Введите текст объявления ({player}, {reward}). Введите <white>cancel</white> для отмены.'
+  editor-prompt-lore: '<yellow>Введите строку описания в чат. Введите <white>cancel</white> для отмены.'
+  editor-prompt-command: '<yellow>Введите команду консоли без слеша. Введите <white>cancel</white> для отмены.'
+  editor-prompt-create: '<yellow>Введите новый ID награды. Введите <white>cancel</white> для отмены.'
+  editor-invalid-material: '<red>Неверный материал: <white>{value}</white>.'
+  editor-id-exists: '<red>Награда с ID <white>{id}</white> уже существует.'
+
+leaderboard:
+  header: '<gold><bold>Топ игроков</bold> <dark_gray>| <gray>Стр. {page}/{max_page}'
+  entry: '<gold>#{rank} <white>{player} <dark_gray>- <aqua>{time}'
+  empty: '<gray>Список лидеров пока пуст.'
+
+gui:
+  profile-name: '<aqua><bold>Ваш профиль</bold>'
+  profile-lore:
+    - '<gray>Всего времени: <white>{total}'
+    - '<gray>Сессия: <aqua>{session}'
+    - '<gray>Сегодня: <green>{daily}'
+    - '<gray>За неделю: <yellow>{weekly}'
+    - '<gray>Место: <gold>#{rank}'
+    - '<gray>Статус: {afk_status}'
+    - ''
+    - '<gray>Доступно наград: <green>{claimable}'
+    - '<yellow>Нажмите для вывода в чат'
+  leaderboard-button-name: '<gold><bold>Топ игроков</bold>'
+  leaderboard-button-lore:
+    - '<gray>Посмотреть самых активных'
+    - '<gray>игроков на сервере.'
+    - ''
+    - '<gray>Ваше место: <gold>#{rank}'
+    - '<yellow>Нажмите чтобы открыть'
+  claim-all-name: '<green><bold>Забрать все</bold>'
+  claim-all-lore:
+    - '<gray>Доступно: <green>{claimable}'
+    - '<yellow>Нажмите чтобы забрать все'
+  back-button: '<yellow>« Назад'
+  close-button: '<red>Закрыть меню'
+  prev-page: '<aqua>« Назад'
+  next-page: '<aqua>Вперед »'
+
+help:
+  header: '<aqua><bold>Advanced Playtime</bold> <dark_gray>| <gray>Команды'
+  entries:
+    - '<aqua>/playtime gui <dark_gray>- <gray>Открыть меню наград'
+    - '<aqua>/playtime reward <dark_gray>- <gray>Открыть или забрать награды'
+    - '<aqua>/playtime check [игрок] <dark_gray>- <gray>Проверить время игры'
+    - '<aqua>/playtime top [стр] <dark_gray>- <gray>Открыть таблицу лидеров'
+  admin-entries:
+    - '<red>/playtime editor <dark_gray>- <gray>Открыть интерактивный редактор'
+    - '<red>/playtime set|add|remove <игрок> <время> <dark_gray>- <gray>Изменить время'
+    - '<red>/playtime reset <игрок|all> <dark_gray>- <gray>Сбросить данные'
+    - '<red>/playtime afk [игрок] <dark_gray>- <gray>Проверить статус AFK'
+    - '<red>/playtime migrate <yaml|sqlite|mysql> <dark_gray>- <gray>Миграция базы данных'
+    - '<red>/playtime reload <dark_gray>- <gray>Перезагрузить конфиг'

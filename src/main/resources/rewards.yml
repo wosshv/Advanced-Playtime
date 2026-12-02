@@ -1,0 +1,790 @@
+# =====================================================================
+# Advanced Playtime - Rewards Configuration (rewards.yml)
+# Documentation & Wiki: https://github.com/wosshv/Advanced-Playtime/wiki
+#
+# Reward Options:
+# - required-seconds : Total playtime required in seconds to unlock
+# - repeatable       : true = claimable every interval of required-seconds
+# - permission       : Optional permission node required to claim
+# - display-name     : Reward title in MiniMessage format (editable in-game)
+# - icon             : Minecraft material name used in the GUI
+# - lore             : Custom description lines displayed in the GUI
+# - items            : Direct item rewards formatted as "MATERIAL:AMOUNT"
+# - broadcast        : Optional server-wide announcement on claim
+# - commands         : Optional actions executed on claim. Placeholders:
+#                      {player}, {uuid}, {reward}, {display_name}
+#
+# Supported Action Tags inside "commands":
+#   [CONSOLE_COMMAND] <cmd>                - Run command as server console
+#   [PLAYER_COMMAND] <cmd>                 - Run command as the player
+#   [OP_COMMAND] <cmd>                     - Run command as player with temporary OP
+#   [MESSAGE] <minimessage>                - Send private message to player
+#   [BROADCAST] <minimessage>              - Broadcast message to all players
+#   [TITLE] <title> | <subtitle>           - Display title and subtitle
+#   [ACTIONBAR] <minimessage>              - Display action bar message
+#   [SOUND] <sound_key> [volume] [pitch]   - Play a Minecraft sound
+#   [GIVE_XP] <amount>                     - Give experience points
+#   [GIVE_LEVEL] <levels>                  - Give experience levels
+#   [EFFECT] <effect> <seconds> [amp]      - Apply potion effect
+#   [CLOSE]                                - Close player's open GUI
+# (Entries without a [...] tag default to [CONSOLE_COMMAND])
+# =====================================================================
+
+rewards:
+  reward_1:
+    required-seconds: 300
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #1</bold>'
+    icon: BREAD
+    lore:
+      - '<gray>Reach <white>5 minutes</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>16x Bread'
+      - '<dark_gray>- <white>16x Torch'
+    commands: []
+    items:
+      - 'BREAD:16'
+      - 'TORCH:16'
+    broadcast: ''
+
+  reward_2:
+    required-seconds: 600
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #2</bold>'
+    icon: OAK_LOG
+    lore:
+      - '<gray>Reach <white>10 minutes</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>32x Oak Log'
+      - '<dark_gray>- <white>16x Coal'
+    commands: []
+    items:
+      - 'OAK_LOG:32'
+      - 'COAL:16'
+    broadcast: ''
+
+  reward_3:
+    required-seconds: 900
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #3</bold>'
+    icon: COOKED_BEEF
+    lore:
+      - '<gray>Reach <white>15 minutes</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>16x Steak'
+      - '<dark_gray>- <white>16x Copper Ingot'
+    commands: []
+    items:
+      - 'COOKED_BEEF:16'
+      - 'COPPER_INGOT:16'
+    broadcast: ''
+
+  reward_4:
+    required-seconds: 1800
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #4</bold>'
+    icon: IRON_INGOT
+    lore:
+      - '<gray>Reach <white>30 minutes</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>12x Iron Ingot'
+      - '<dark_gray>- <white>1x Shield'
+    commands: []
+    items:
+      - 'IRON_INGOT:12'
+      - 'SHIELD:1'
+    broadcast: ''
+
+  reward_5:
+    required-seconds: 2700
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #5</bold>'
+    icon: IRON_PICKAXE
+    lore:
+      - '<gray>Reach <white>45 minutes</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>1x Iron Pickaxe'
+      - '<dark_gray>- <white>32x Torch'
+    commands: []
+    items:
+      - 'IRON_PICKAXE:1'
+      - 'TORCH:32'
+    broadcast: ''
+
+  reward_6:
+    required-seconds: 3600
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #6</bold>'
+    icon: GOLD_INGOT
+    lore:
+      - '<gray>Reach <white>1 hour</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>12x Gold Ingot'
+      - '<dark_gray>- <white>2x Golden Apple'
+    commands: []
+    items:
+      - 'GOLD_INGOT:12'
+      - 'GOLDEN_APPLE:2'
+    broadcast: ''
+
+  reward_7:
+    required-seconds: 5400
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #7</bold>'
+    icon: LAPIS_LAZULI
+    lore:
+      - '<gray>Reach <white>1 hour 30 minutes</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>24x Lapis Lazuli'
+      - '<dark_gray>- <white>32x Redstone'
+    commands: []
+    items:
+      - 'LAPIS_LAZULI:24'
+      - 'REDSTONE:32'
+    broadcast: ''
+
+  reward_8:
+    required-seconds: 7200
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #8</bold>'
+    icon: COOKED_PORKCHOP
+    lore:
+      - '<gray>Reach <white>2 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>32x Cooked Porkchop'
+      - '<dark_gray>- <white>24x Iron Ingot'
+    commands: []
+    items:
+      - 'COOKED_PORKCHOP:32'
+      - 'IRON_INGOT:24'
+    broadcast: ''
+
+  reward_9:
+    required-seconds: 10800
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #9</bold>'
+    icon: EXPERIENCE_BOTTLE
+    lore:
+      - '<gray>Reach <white>3 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>16x Experience Bottle'
+      - '<dark_gray>- <white>12x Book'
+    commands: []
+    items:
+      - 'EXPERIENCE_BOTTLE:16'
+      - 'BOOK:12'
+    broadcast: ''
+
+  reward_10:
+    required-seconds: 14400
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #10</bold>'
+    icon: ENDER_PEARL
+    lore:
+      - '<gray>Reach <white>4 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>8x Ender Pearl'
+      - '<dark_gray>- <white>8x Obsidian'
+    commands: []
+    items:
+      - 'ENDER_PEARL:8'
+      - 'OBSIDIAN:8'
+    broadcast: ''
+
+  reward_11:
+    required-seconds: 18000
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #11</bold>'
+    icon: DIAMOND
+    lore:
+      - '<gray>Reach <white>5 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>6x Diamond'
+      - '<dark_gray>- <white>16x Golden Carrot'
+    commands: []
+    items:
+      - 'DIAMOND:6'
+      - 'GOLDEN_CARROT:16'
+    broadcast: ''
+
+  reward_12:
+    required-seconds: 21600
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #12</bold>'
+    icon: EMERALD
+    lore:
+      - '<gray>Reach <white>6 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>12x Emerald'
+      - '<dark_gray>- <white>6x Bookshelf'
+    commands: []
+    items:
+      - 'EMERALD:12'
+      - 'BOOKSHELF:6'
+    broadcast: ''
+
+  reward_13:
+    required-seconds: 28800
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #13</bold>'
+    icon: BLAZE_ROD
+    lore:
+      - '<gray>Reach <white>8 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>6x Blaze Rod'
+      - '<dark_gray>- <white>32x Nether Quartz'
+    commands: []
+    items:
+      - 'BLAZE_ROD:6'
+      - 'QUARTZ:32'
+    broadcast: ''
+
+  reward_14:
+    required-seconds: 36000
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #14</bold>'
+    icon: GOLDEN_APPLE
+    lore:
+      - '<gray>Reach <white>10 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>10x Diamond'
+      - '<dark_gray>- <white>4x Golden Apple'
+    commands: []
+    items:
+      - 'DIAMOND:10'
+      - 'GOLDEN_APPLE:4'
+    broadcast: ''
+
+  reward_15:
+    required-seconds: 43200
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #15</bold>'
+    icon: ANVIL
+    lore:
+      - '<gray>Reach <white>12 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>1x Anvil'
+      - '<dark_gray>- <white>32x Experience Bottle'
+    commands: []
+    items:
+      - 'ANVIL:1'
+      - 'EXPERIENCE_BOTTLE:32'
+    broadcast: ''
+
+  reward_16:
+    required-seconds: 50400
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #16</bold>'
+    icon: SLIME_BALL
+    lore:
+      - '<gray>Reach <white>14 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>16x Slimeball'
+      - '<dark_gray>- <white>24x Amethyst Shard'
+    commands: []
+    items:
+      - 'SLIME_BALL:16'
+      - 'AMETHYST_SHARD:24'
+    broadcast: ''
+
+  reward_17:
+    required-seconds: 57600
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #17</bold>'
+    icon: GOLDEN_CARROT
+    lore:
+      - '<gray>Reach <white>16 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>24x Emerald'
+      - '<dark_gray>- <white>32x Golden Carrot'
+    commands: []
+    items:
+      - 'EMERALD:24'
+      - 'GOLDEN_CARROT:32'
+    broadcast: ''
+
+  reward_18:
+    required-seconds: 64800
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #18</bold>'
+    icon: GHAST_TEAR
+    lore:
+      - '<gray>Reach <white>18 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>4x Ghast Tear'
+      - '<dark_gray>- <white>16x Obsidian'
+    commands: []
+    items:
+      - 'GHAST_TEAR:4'
+      - 'OBSIDIAN:16'
+    broadcast: ''
+
+  reward_19:
+    required-seconds: 72000
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #19</bold>'
+    icon: DIAMOND
+    lore:
+      - '<gray>Reach <white>20 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>16x Diamond'
+      - '<dark_gray>- <white>48x Experience Bottle'
+    commands: []
+    items:
+      - 'DIAMOND:16'
+      - 'EXPERIENCE_BOTTLE:48'
+    broadcast: ''
+
+  reward_20:
+    required-seconds: 79200
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #20</bold>'
+    icon: ANCIENT_DEBRIS
+    lore:
+      - '<gray>Reach <white>22 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>2x Ancient Debris'
+      - '<dark_gray>- <white>2x Block of Gold'
+    commands: []
+    items:
+      - 'ANCIENT_DEBRIS:2'
+      - 'GOLD_BLOCK:2'
+    broadcast: ''
+
+  reward_21:
+    required-seconds: 86400
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #21</bold>'
+    icon: NETHERITE_SCRAP
+    lore:
+      - '<gray>Reach <white>24 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>4x Netherite Scrap'
+      - '<dark_gray>- <white>1x Enchanted Golden Apple'
+    commands: []
+    items:
+      - 'NETHERITE_SCRAP:4'
+      - 'ENCHANTED_GOLDEN_APPLE:1'
+    broadcast: ''
+
+  reward_22:
+    required-seconds: 108000
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #22</bold>'
+    icon: DIAMOND_BLOCK
+    lore:
+      - '<gray>Reach <white>30 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>2x Block of Diamond'
+      - '<dark_gray>- <white>64x Golden Carrot'
+    commands: []
+    items:
+      - 'DIAMOND_BLOCK:2'
+      - 'GOLDEN_CARROT:64'
+    broadcast: ''
+
+  reward_23:
+    required-seconds: 129600
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #23</bold>'
+    icon: EMERALD_BLOCK
+    lore:
+      - '<gray>Reach <white>36 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>4x Block of Emerald'
+      - '<dark_gray>- <white>64x Experience Bottle'
+    commands: []
+    items:
+      - 'EMERALD_BLOCK:4'
+      - 'EXPERIENCE_BOTTLE:64'
+    broadcast: ''
+
+  reward_24:
+    required-seconds: 151200
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #24</bold>'
+    icon: SHULKER_SHELL
+    lore:
+      - '<gray>Reach <white>42 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>2x Shulker Shell'
+      - '<dark_gray>- <white>16x Ender Pearl'
+    commands: []
+    items:
+      - 'SHULKER_SHELL:2'
+      - 'ENDER_PEARL:16'
+    broadcast: ''
+
+  reward_25:
+    required-seconds: 172800
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #25</bold>'
+    icon: NETHERITE_INGOT
+    lore:
+      - '<gray>Reach <white>2 days</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>1x Netherite Ingot'
+      - '<dark_gray>- <white>8x Golden Apple'
+    commands: []
+    items:
+      - 'NETHERITE_INGOT:1'
+      - 'GOLDEN_APPLE:8'
+    broadcast: ''
+
+  reward_26:
+    required-seconds: 194400
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #26</bold>'
+    icon: IRON_BLOCK
+    lore:
+      - '<gray>Reach <white>54 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>8x Block of Iron'
+      - '<dark_gray>- <white>4x Block of Gold'
+    commands: []
+    items:
+      - 'IRON_BLOCK:8'
+      - 'GOLD_BLOCK:4'
+    broadcast: ''
+
+  reward_27:
+    required-seconds: 216000
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #27</bold>'
+    icon: HEART_OF_THE_SEA
+    lore:
+      - '<gray>Reach <white>60 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>1x Heart of the Sea'
+      - '<dark_gray>- <white>8x Nautilus Shell'
+    commands: []
+    items:
+      - 'HEART_OF_THE_SEA:1'
+      - 'NAUTILUS_SHELL:8'
+    broadcast: ''
+
+  reward_28:
+    required-seconds: 259200
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #28</bold>'
+    icon: TOTEM_OF_UNDYING
+    lore:
+      - '<gray>Reach <white>3 days</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>1x Totem of Undying'
+      - '<dark_gray>- <white>3x Block of Diamond'
+    commands: []
+    items:
+      - 'TOTEM_OF_UNDYING:1'
+      - 'DIAMOND_BLOCK:3'
+    broadcast: ''
+
+  reward_29:
+    required-seconds: 302400
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #29</bold>'
+    icon: SHULKER_SHELL
+    lore:
+      - '<gray>Reach <white>84 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>4x Shulker Shell'
+      - '<dark_gray>- <white>32x Obsidian'
+    commands: []
+    items:
+      - 'SHULKER_SHELL:4'
+      - 'OBSIDIAN:32'
+    broadcast: ''
+
+  reward_30:
+    required-seconds: 345600
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #30</bold>'
+    icon: NETHERITE_INGOT
+    lore:
+      - '<gray>Reach <white>4 days</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>2x Netherite Ingot'
+      - '<dark_gray>- <white>1x Enchanted Golden Apple'
+    commands: []
+    items:
+      - 'NETHERITE_INGOT:2'
+      - 'ENCHANTED_GOLDEN_APPLE:1'
+    broadcast: ''
+
+  reward_31:
+    required-seconds: 388800
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #31</bold>'
+    icon: EMERALD_BLOCK
+    lore:
+      - '<gray>Reach <white>108 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>8x Block of Emerald'
+      - '<dark_gray>- <white>8x Block of Lapis Lazuli'
+    commands: []
+    items:
+      - 'EMERALD_BLOCK:8'
+      - 'LAPIS_BLOCK:8'
+    broadcast: ''
+
+  reward_32:
+    required-seconds: 432000
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #32</bold>'
+    icon: DIAMOND_BLOCK
+    lore:
+      - '<gray>Reach <white>5 days</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>4x Block of Diamond'
+      - '<dark_gray>- <white>64x Experience Bottle'
+    commands: []
+    items:
+      - 'DIAMOND_BLOCK:4'
+      - 'EXPERIENCE_BOTTLE:64'
+    broadcast: ''
+
+  reward_33:
+    required-seconds: 475200
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #33</bold>'
+    icon: BLAZE_ROD
+    lore:
+      - '<gray>Reach <white>132 hours</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>16x Blaze Rod'
+      - '<dark_gray>- <white>8x Ghast Tear'
+    commands: []
+    items:
+      - 'BLAZE_ROD:16'
+      - 'GHAST_TEAR:8'
+    broadcast: ''
+
+  reward_34:
+    required-seconds: 518400
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #34</bold>'
+    icon: TRIDENT
+    lore:
+      - '<gray>Reach <white>6 days</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>1x Trident'
+      - '<dark_gray>- <white>1x Heart of the Sea'
+    commands: []
+    items:
+      - 'TRIDENT:1'
+      - 'HEART_OF_THE_SEA:1'
+    broadcast: ''
+
+  reward_35:
+    required-seconds: 604800
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #35</bold>'
+    icon: ELYTRA
+    lore:
+      - '<gray>Reach <white>7 days</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>1x Elytra'
+      - '<dark_gray>- <white>64x Firework Rocket'
+    commands: []
+    items:
+      - 'ELYTRA:1'
+      - 'FIREWORK_ROCKET:64'
+    broadcast: ''
+
+  reward_36:
+    required-seconds: 691200
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #36</bold>'
+    icon: NETHERITE_INGOT
+    lore:
+      - '<gray>Reach <white>8 days</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>3x Netherite Ingot'
+      - '<dark_gray>- <white>12x Golden Apple'
+    commands: []
+    items:
+      - 'NETHERITE_INGOT:3'
+      - 'GOLDEN_APPLE:12'
+    broadcast: ''
+
+  reward_37:
+    required-seconds: 777600
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #37</bold>'
+    icon: TOTEM_OF_UNDYING
+    lore:
+      - '<gray>Reach <white>9 days</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>2x Totem of Undying'
+      - '<dark_gray>- <white>4x Shulker Shell'
+    commands: []
+    items:
+      - 'TOTEM_OF_UNDYING:2'
+      - 'SHULKER_SHELL:4'
+    broadcast: ''
+
+  reward_38:
+    required-seconds: 864000
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #38</bold>'
+    icon: DIAMOND_BLOCK
+    lore:
+      - '<gray>Reach <white>10 days</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>8x Block of Diamond'
+      - '<dark_gray>- <white>8x Block of Emerald'
+    commands: []
+    items:
+      - 'DIAMOND_BLOCK:8'
+      - 'EMERALD_BLOCK:8'
+    broadcast: ''
+
+  reward_39:
+    required-seconds: 950400
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #39</bold>'
+    icon: NETHER_STAR
+    lore:
+      - '<gray>Reach <white>11 days</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>1x Nether Star'
+      - '<dark_gray>- <white>64x Obsidian'
+    commands: []
+    items:
+      - 'NETHER_STAR:1'
+      - 'OBSIDIAN:64'
+    broadcast: ''
+
+  reward_40:
+    required-seconds: 1036800
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #40</bold>'
+    icon: ENCHANTED_GOLDEN_APPLE
+    lore:
+      - '<gray>Reach <white>12 days</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>4x Netherite Ingot'
+      - '<dark_gray>- <white>2x Enchanted Golden Apple'
+    commands: []
+    items:
+      - 'NETHERITE_INGOT:4'
+      - 'ENCHANTED_GOLDEN_APPLE:2'
+    broadcast: ''
+
+  reward_41:
+    required-seconds: 1123200
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #41</bold>'
+    icon: BEACON
+    lore:
+      - '<gray>Reach <white>13 days</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>1x Beacon'
+      - '<dark_gray>- <white>16x Block of Gold'
+    commands: []
+    items:
+      - 'BEACON:1'
+      - 'GOLD_BLOCK:16'
+    broadcast: ''
+
+  reward_42:
+    required-seconds: 1209600
+    repeatable: false
+    permission: ''
+    display-name: '<white><bold>Reward #42</bold>'
+    icon: NETHERITE_BLOCK
+    lore:
+      - '<gray>Reach <white>14 days</white> of active playtime.'
+      - ''
+      - '<yellow>Contains:'
+      - '<dark_gray>- <white>1x Block of Netherite'
+      - '<dark_gray>- <white>3x Enchanted Golden Apple'
+      - '<dark_gray>- <white>2x Totem of Undying'
+    commands: []
+    items:
+      - 'NETHERITE_BLOCK:1'
+      - 'ENCHANTED_GOLDEN_APPLE:3'
+      - 'TOTEM_OF_UNDYING:2'
+    broadcast: ''

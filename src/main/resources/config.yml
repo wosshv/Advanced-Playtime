@@ -1,0 +1,80 @@
+# =====================================================================
+# Advanced Playtime - Main Configuration (config.yml)
+# Documentation & Wiki: https://github.com/wosshv/Advanced-Playtime/wiki
+# =====================================================================
+
+# Active language file loaded from the lang/ folder
+# Built-in: en_US, id_ID, es_ES, de_DE, fr_FR, pt_BR, zh_CN, ru_RU
+language: en_US
+
+# Default action when a player runs /playtime without arguments (GUI or CHAT)
+default-command-action: GUI
+
+# Player data storage settings
+storage:
+  # Supported storage backends: SQLITE (recommended), YAML, or MYSQL
+  type: SQLITE
+  # Auto-save interval for online players (in seconds)
+  auto-save-interval-seconds: 300
+  # MySQL / MariaDB connection settings (used when type is MYSQL)
+  mysql:
+    host: 127.0.0.1
+    port: 3306
+    database: advanced_playtime
+    username: root
+    password: ''
+    table-prefix: apt_
+    use-ssl: false
+    pool-size: 10
+
+# AFK detection settings to prevent idle playtime farming
+afk:
+  enabled: true
+  # Inactivity threshold before marking a player as AFK (in seconds)
+  timeout-seconds: 300
+  # Pause playtime accumulation while the player is AFK
+  pause-playtime: true
+  # Notify the player when entering and leaving AFK status
+  notify-player: true
+  # Require head orientation changes to prevent water-pool AFK bypasses
+  check-head-rotation: true
+
+# Milestone and reward settings
+rewards:
+  # Automatically claim eligible rewards when unlocked
+  auto-claim: false
+  # Notify players when a new reward becomes ready to claim
+  notify-when-claimable: true
+  # Interval for checking online player reward eligibility (in seconds)
+  check-interval-seconds: 10
+  # Sound effects using standard Minecraft sound keys (1.21.x - 26.3 safe)
+  sounds:
+    enabled: true
+    claim: minecraft:entity.player.levelup
+    unlock: minecraft:entity.experience_orb.pickup
+    error: minecraft:entity.villager.no
+    click: minecraft:ui.button.click
+
+# Server leaderboard settings
+leaderboard:
+  # Maximum number of entries cached in the leaderboard
+  max-entries: 100
+  # Async cache refresh interval (in seconds)
+  refresh-interval-seconds: 60
+  # Entries displayed per page when using chat mode
+  chat-entries-per-page: 10
+  # Open the leaderboard GUI by default when running /playtime top
+  open-gui-by-default: true
+
+# Progress bar appearance (uses Bedrock/Geyser-safe characters)
+progress-bar:
+  length: 14
+  filled-symbol: '|'
+  empty-symbol: '|'
+  filled-color: '<green>'
+  empty-color: '<dark_gray>'
+
+# Async update checker powered by Modrinth API
+update-checker:
+  enabled: true
+  notify-ops-on-join: true

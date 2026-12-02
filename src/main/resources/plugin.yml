@@ -1,0 +1,55 @@
+name: AdvancedPlaytime
+version: ${version}
+main: id.advancedplaytime.AdvancedPlaytimePlugin
+api-version: '1.21'
+folia-supported: true
+authors: [AdvancedPlaytime]
+description: Modern playtime tracking and rewards plugin for Paper and Folia 1.21.x - 26.3
+softdepend: [PlaceholderAPI, Vault, LuckPerms, Essentials, floodgate, Geyser-Spigot, ViaVersion]
+libraries:
+  - com.zaxxer:HikariCP:6.2.1
+  - org.xerial:sqlite-jdbc:3.49.1.0
+  - com.mysql:mysql-connector-j:9.2.0
+
+commands:
+  playtime:
+    description: Main command for Advanced Playtime
+    usage: /playtime <gui|reward|check|top|help|reload|reset|set|add|remove|editor|afk|migrate>
+    aliases: [apt, pt]
+
+permissions:
+  advancedplaytime.use:
+    default: true
+  advancedplaytime.gui:
+    default: true
+  advancedplaytime.reward:
+    default: true
+  advancedplaytime.check:
+    default: true
+  advancedplaytime.check.others:
+    default: op
+  advancedplaytime.top:
+    default: true
+  advancedplaytime.afk.bypass:
+    default: false
+  advancedplaytime.admin:
+    default: op
+    children:
+      advancedplaytime.admin.reload: true
+      advancedplaytime.admin.reset: true
+      advancedplaytime.admin.modify: true
+      advancedplaytime.admin.editor: true
+      advancedplaytime.admin.afk: true
+      advancedplaytime.admin.migrate: true
+  advancedplaytime.admin.reload:
+    default: op
+  advancedplaytime.admin.reset:
+    default: op
+  advancedplaytime.admin.modify:
+    default: op
+  advancedplaytime.admin.editor:
+    default: op
+  advancedplaytime.admin.afk:
+    default: op
+  advancedplaytime.admin.migrate:
+    default: op

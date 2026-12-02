@@ -1,0 +1,139 @@
+# =====================================================================
+# Advanced Playtime - Simplified Chinese (lang/zh_CN.yml)
+# Documentation & Wiki: https://github.com/wosshv/Advanced-Playtime/wiki
+# =====================================================================
+
+prefix: '<aqua><bold>Playtime</bold> <dark_gray>» <reset>'
+
+general:
+  no-permission: '<red>你没有权限使用此命令。'
+  player-only: '<red>此命令只能由玩家执行。'
+  player-not-found: '<red>未找到玩家 <white>{player}</white>。'
+  invalid-time: '<red>时间格式无效！示例：<white>30m</white>, <white>2h30m</white>, <white>1d</white>。'
+  unknown-subcommand: '<red>未知子命令。请输入 <white>/playtime help</white> 查看帮助。'
+  reloaded: '<green>所有配置、奖励、菜单和语言文件已重新加载。'
+
+time:
+  days: '天'
+  hours: '时'
+  minutes: '分'
+  seconds: '秒'
+
+playtime:
+  check-self:
+    - '<dark_gray>----------------------------------------'
+    - '<aqua><bold>你的在线时长统计</bold>'
+    - '<gray>总在线时长: <white>{total}'
+    - '<gray>本次在线: <aqua>{session}'
+    - '<gray>今日在线: <green>{daily}'
+    - '<gray>本周在线: <yellow>{weekly}'
+    - '<gray>服务器排名: <gold>#{rank}'
+    - '<gray>挂机状态: {afk_status}'
+    - '<dark_gray>----------------------------------------'
+  check-other:
+    - '<dark_gray>----------------------------------------'
+    - '<aqua><bold>在线时长统计</bold> <dark_gray>| <white>{player}'
+    - '<gray>总在线时长: <white>{total}'
+    - '<gray>本次在线: <aqua>{session}'
+    - '<gray>今日在线: <green>{daily}'
+    - '<gray>本周在线: <yellow>{weekly}'
+    - '<gray>服务器排名: <gold>#{rank}'
+    - '<dark_gray>----------------------------------------'
+
+afk:
+  entered: '<yellow>你已进入挂机状态，在线时长统计已暂停。'
+  returned: '<green>欢迎回来！在线时长统计已恢复。'
+  status-yes: '<red>挂机中'
+  status-no: '<green>活跃'
+  check-info: '<gray>玩家 <white>{player}</white> 的挂机状态: {afk_status}'
+
+reward:
+  claimed: '<green>成功领取奖励 <white>{reward}</white>！'
+  claimed-all: '<green>成功一键领取 <white>{count}</white> 个奖励！'
+  none-claimable: '<yellow>当前没有可领取的奖励。'
+  not-found: '<red>未找到奖励 ID：<white>{id}</white>。'
+  locked: '<red>该奖励尚未解锁。剩余时间：<white>{remaining}</white>。'
+  already-claimed: '<yellow>你已经领取过此奖励。'
+  no-reward-permission: '<red>你没有权限领取此奖励。'
+  unlocked-notify: '<green>奖励 <white>{reward}</white> 已解锁！输入 <aqua>/playtime reward</aqua> 领取。'
+  target-label: '<gray>所需时长: <white>{time}'
+  progress-label: '<gray>进度: {bar} <white>{percent}%'
+  remaining-label: '<gray>剩余时间: <yellow>{time}'
+  available-label: '<gray>可领取次数: <green>{count}x'
+  status-claimable: '<green><bold>[可领取]</bold>'
+  status-claimed: '<gray><bold>[已领取]</bold>'
+  status-locked: '<red><bold>[未解锁]</bold>'
+
+admin:
+  set: '<green>已将 <white>{player}</white> 的在线时长设置为 <aqua>{time}</aqua>。'
+  add: '<green>已为 <white>{player}</white> 增加 <aqua>{amount}</aqua> (总计: <white>{total}</white>)。'
+  remove: '<green>已为 <white>{player}</white> 减少 <aqua>{amount}</aqua> (总计: <white>{total}</white>)。'
+  reset-player: '<green>已重置 <white>{player}</white> 的时长与奖励记录。'
+  reset-all-confirm: '<red>警告！输入 <white>/playtime reset all confirm</white> 确认清空所有玩家数据。'
+  reset-all-done: '<green>所有玩家在线时长数据已清空。'
+  migrate-started: '<yellow>正在迁移数据到 <white>{target}</white>...'
+  migrate-done: '<green>迁移完成！共转移 <white>{count}</white> 条数据到 <white>{target}</white>。'
+  migrate-same: '<red>服务器当前已经在使用 <white>{target}</white> 存储。'
+  migrate-failed: '<red>迁移失败：<white>{error}</white>'
+  editor-created: '<green>已创建新奖励：<white>{id}</white>。'
+  editor-deleted: '<red>已删除奖励：<white>{id}</white>。'
+  editor-updated: '<green>已更新奖励：<white>{id}</white>。'
+  editor-items-saved: '<green>已为 <white>{id}</white> 保存 <white>{count}</white> 个物品。'
+  editor-cancelled: '<yellow>已取消输入，正在重新打开编辑器...'
+  editor-prompt-name: '<yellow>请在聊天栏输入新名称，输入 <white>cancel</white> 取消。'
+  editor-prompt-time: '<yellow>请输入所需时长 (如 <white>15m</white>, <white>2h</white>)，输入 <white>cancel</white> 取消。'
+  editor-prompt-icon: '<yellow>请输入 Minecraft 物品材质名 (如 <white>DIAMOND</white>)，输入 <white>cancel</white> 取消。'
+  editor-prompt-permission: '<yellow>请输入权限节点，输入 <white>cancel</white> 取消。'
+  editor-prompt-broadcast: '<yellow>请输入全服广播内容 ({player}, {reward})，输入 <white>cancel</white> 取消。'
+  editor-prompt-lore: '<yellow>请输入描述行内容，输入 <white>cancel</white> 取消。'
+  editor-prompt-command: '<yellow>请输入控制台命令 (无需斜杠)，输入 <white>cancel</white> 取消。'
+  editor-prompt-create: '<yellow>请输入新奖励 ID，输入 <white>cancel</white> 取消。'
+  editor-invalid-material: '<red>无效材质名称：<white>{value}</white>。'
+  editor-id-exists: '<red>奖励 ID <white>{id}</white> 已存在。'
+
+leaderboard:
+  header: '<gold><bold>在线时长排行榜</bold> <dark_gray>| <gray>第 {page}/{max_page} 页'
+  entry: '<gold>#{rank} <white>{player} <dark_gray>- <aqua>{time}'
+  empty: '<gray>暂无排行榜数据。'
+
+gui:
+  profile-name: '<aqua><bold>个人资料</bold>'
+  profile-lore:
+    - '<gray>总时长: <white>{total}'
+    - '<gray>本次在线: <aqua>{session}'
+    - '<gray>今日: <green>{daily}'
+    - '<gray>本周: <yellow>{weekly}'
+    - '<gray>排名: <gold>#{rank}'
+    - '<gray>状态: {afk_status}'
+    - ''
+    - '<gray>可领取奖励: <green>{claimable}'
+    - '<yellow>点击在聊天栏显示'
+  leaderboard-button-name: '<gold><bold>在线排行榜</bold>'
+  leaderboard-button-lore:
+    - '<gray>查看全服最活跃的玩家。'
+    - ''
+    - '<gray>你的排名: <gold>#{rank}'
+    - '<yellow>点击打开'
+  claim-all-name: '<green><bold>一键领取全部</bold>'
+  claim-all-lore:
+    - '<gray>当前可领取: <green>{claimable}'
+    - '<yellow>点击全部领取'
+  back-button: '<yellow>« 返回'
+  close-button: '<red>关闭菜单'
+  prev-page: '<aqua>« 上一页'
+  next-page: '<aqua>下一页 »'
+
+help:
+  header: '<aqua><bold>Advanced Playtime</bold> <dark_gray>| <gray>命令列表'
+  entries:
+    - '<aqua>/playtime gui <dark_gray>- <gray>打开在线奖励菜单'
+    - '<aqua>/playtime reward <dark_gray>- <gray>打开菜单或领取奖励'
+    - '<aqua>/playtime check [玩家] <dark_gray>- <gray>查询在线时长'
+    - '<aqua>/playtime top [页码] <dark_gray>- <gray>查看在线排行榜'
+  admin-entries:
+    - '<red>/playtime editor <dark_gray>- <gray>打开游戏内奖励编辑器'
+    - '<red>/playtime set|add|remove <玩家> <时间> <dark_gray>- <gray>修改玩家时长'
+    - '<red>/playtime reset <玩家|all> <dark_gray>- <gray>重置玩家数据'
+    - '<red>/playtime afk [玩家] <dark_gray>- <gray>检查挂机状态'
+    - '<red>/playtime migrate <yaml|sqlite|mysql> <dark_gray>- <gray>迁移存储类型'
+    - '<red>/playtime reload <dark_gray>- <gray>重载插件配置'

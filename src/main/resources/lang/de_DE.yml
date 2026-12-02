@@ -1,0 +1,140 @@
+# =====================================================================
+# Advanced Playtime - German (Germany) (lang/de_DE.yml)
+# Documentation & Wiki: https://github.com/wosshv/Advanced-Playtime/wiki
+# =====================================================================
+
+prefix: '<aqua><bold>Playtime</bold> <dark_gray>» <reset>'
+
+general:
+  no-permission: '<red>Du hast keine Berechtigung fuer diesen Befehl.'
+  player-only: '<red>Dieser Befehl kann nur von Spielern ausgefuehrt werden.'
+  player-not-found: '<red>Spieler <white>{player}</white> wurde nicht gefunden.'
+  invalid-time: '<red>Ungueltiges Zeitformat! Beispiele: <white>30m</white>, <white>2h30m</white>, <white>1d</white>.'
+  unknown-subcommand: '<red>Unbekannter Unterbefehl. Nutze <white>/playtime help</white>.'
+  reloaded: '<green>Alle Konfigurationen, Belohnungen, Menues und Sprachen wurden neu geladen.'
+
+time:
+  days: 'T'
+  hours: 'Std'
+  minutes: 'Min'
+  seconds: 'Sek'
+
+playtime:
+  check-self:
+    - '<dark_gray>----------------------------------------'
+    - '<aqua><bold>Deine Spielzeit-Statistiken</bold>'
+    - '<gray>Gesamtzeit: <white>{total}'
+    - '<gray>Aktuelle Sitzung: <aqua>{session}'
+    - '<gray>Heute: <green>{daily}'
+    - '<gray>Diese Woche: <yellow>{weekly}'
+    - '<gray>Server-Rang: <gold>#{rank}'
+    - '<gray>AFK-Status: {afk_status}'
+    - '<dark_gray>----------------------------------------'
+  check-other:
+    - '<dark_gray>----------------------------------------'
+    - '<aqua><bold>Spielzeit-Statistiken</bold> <dark_gray>| <white>{player}'
+    - '<gray>Gesamtzeit: <white>{total}'
+    - '<gray>Aktuelle Sitzung: <aqua>{session}'
+    - '<gray>Heute: <green>{daily}'
+    - '<gray>Diese Woche: <yellow>{weekly}'
+    - '<gray>Server-Rang: <gold>#{rank}'
+    - '<dark_gray>----------------------------------------'
+
+afk:
+  entered: '<yellow>Du bist jetzt AFK. Die Spielzeit wird pausiert.'
+  returned: '<green>Willkommen zurueck! Die Spielzeit laeuft weiter.'
+  status-yes: '<red>AFK'
+  status-no: '<green>Aktiv'
+  check-info: '<gray>AFK-Status von <white>{player}</white>: {afk_status}'
+
+reward:
+  claimed: '<green>Belohnung <white>{reward}</white> erfolgreich abgeholt!'
+  claimed-all: '<green>Es wurden <white>{count}</white> Belohnungen abgeholt!'
+  none-claimable: '<yellow>Derzeit sind keine Belohnungen verfuegbar.'
+  not-found: '<red>Belohnung mit ID <white>{id}</white> nicht gefunden.'
+  locked: '<red>Diese Belohnung ist gesperrt. Verbleibend: <white>{remaining}</white>.'
+  already-claimed: '<yellow>Du hast diese Belohnung bereits abgeholt.'
+  no-reward-permission: '<red>Keine Berechtigung fuer diese Belohnung.'
+  unlocked-notify: '<green>Belohnung <white>{reward}</white> ist bereit! Nutze <aqua>/playtime reward</aqua>.'
+  target-label: '<gray>Benoetigt: <white>{time}'
+  progress-label: '<gray>Fortschritt: {bar} <white>{percent}%'
+  remaining-label: '<gray>Verbleibend: <yellow>{time}'
+  available-label: '<gray>Verfuegbar: <green>{count}x'
+  status-claimable: '<green><bold>[ABHOLBEREIT]</bold>'
+  status-claimed: '<gray><bold>[ABGEHOLT]</bold>'
+  status-locked: '<red><bold>[GESPERRT]</bold>'
+
+admin:
+  set: '<green>Spielzeit von <white>{player}</white> auf <aqua>{time}</aqua> gesetzt.'
+  add: '<green><aqua>{amount}</aqua> zu <white>{player}</white> hinzugefuegt (Gesamt: <white>{total}</white>).'
+  remove: '<green><aqua>{amount}</aqua> von <white>{player}</white> entfernt (Gesamt: <white>{total}</white>).'
+  reset-player: '<green>Spielzeit und Belohnungen von <white>{player}</white> zurueckgesetzt.'
+  reset-all-confirm: '<red>Warnung! Tippe <white>/playtime reset all confirm</white> um ALLE Daten zu loeschen.'
+  reset-all-done: '<green>Alle Spielerdaten wurden geloescht.'
+  migrate-started: '<yellow>Starte Migration zu <white>{target}</white>...'
+  migrate-done: '<green>Migration fertig! <white>{count}</white> Eintraege zu <white>{target}</white> uebertragen.'
+  migrate-same: '<red>Der Server nutzt bereits <white>{target}</white>.'
+  migrate-failed: '<red>Migration fehlgeschlagen: <white>{error}</white>'
+  editor-created: '<green>Neue Belohnung erstellt: <white>{id}</white>.'
+  editor-deleted: '<red>Belohnung geloescht: <white>{id}</white>.'
+  editor-updated: '<green>Belohnung aktualisiert: <white>{id}</white>.'
+  editor-items-saved: '<green><white>{count}</white> Item(s) fuer <white>{id}</white> gespeichert.'
+  editor-cancelled: '<yellow>Eingabe abgebrochen. Editor wird geoeffnet...'
+  editor-prompt-name: '<yellow>Gib den neuen Anzeigenamen im Chat ein. Tippe <white>cancel</white> zum Abbrechen.'
+  editor-prompt-time: '<yellow>Gib die benoetigte Zeit ein (z.B. <white>15m</white>, <white>2h</white>). Tippe <white>cancel</white> zum Abbrechen.'
+  editor-prompt-icon: '<yellow>Gib den Minecraft-Materialnamen ein (z.B. <white>DIAMOND</white>). Tippe <white>cancel</white> zum Abbrechen.'
+  editor-prompt-permission: '<yellow>Gib die Permission ein. Tippe <white>cancel</white> zum Abbrechen.'
+  editor-prompt-broadcast: '<yellow>Gib die Broadcast-Nachricht ein ({player}, {reward}). Tippe <white>cancel</white> zum Abbrechen.'
+  editor-prompt-lore: '<yellow>Gib die Lore-Zeile im Chat ein. Tippe <white>cancel</white> zum Abbrechen.'
+  editor-prompt-command: '<yellow>Gib den Konsolenbefehl ohne Slash ein. Tippe <white>cancel</white> zum Abbrechen.'
+  editor-prompt-create: '<yellow>Gib die neue Belohnungs-ID ein. Tippe <white>cancel</white> zum Abbrechen.'
+  editor-invalid-material: '<red>Ungueltiges Material: <white>{value}</white>.'
+  editor-id-exists: '<red>Eine Belohnung mit ID <white>{id}</white> existiert bereits.'
+
+leaderboard:
+  header: '<gold><bold>Top Spielzeit</bold> <dark_gray>| <gray>Seite {page}/{max_page}'
+  entry: '<gold>#{rank} <white>{player} <dark_gray>- <aqua>{time}'
+  empty: '<gray>Noch keine Eintraege vorhanden.'
+
+gui:
+  profile-name: '<aqua><bold>Dein Profil</bold>'
+  profile-lore:
+    - '<gray>Gesamtzeit: <white>{total}'
+    - '<gray>Sitzung: <aqua>{session}'
+    - '<gray>Heute: <green>{daily}'
+    - '<gray>Diese Woche: <yellow>{weekly}'
+    - '<gray>Rang: <gold>#{rank}'
+    - '<gray>Status: {afk_status}'
+    - ''
+    - '<gray>Abholbare Belohnungen: <green>{claimable}'
+    - '<yellow>Klicken fuer Chat-Ansicht'
+  leaderboard-button-name: '<gold><bold>Top Spielzeit</bold>'
+  leaderboard-button-lore:
+    - '<gray>Zeige die aktivsten Spieler'
+    - '<gray>auf dem gesamten Server.'
+    - ''
+    - '<gray>Dein Rang: <gold>#{rank}'
+    - '<yellow>Klicken zum Oeffnen'
+  claim-all-name: '<green><bold>Alle Abholen</bold>'
+  claim-all-lore:
+    - '<gray>Verfuegbar: <green>{claimable}'
+    - '<yellow>Klicken um alle abzuholen'
+  back-button: '<yellow>« Zurueck'
+  close-button: '<red>Menue Schliessen'
+  prev-page: '<aqua>« Vorherige Seite'
+  next-page: '<aqua>Naechste Seite »'
+
+help:
+  header: '<aqua><bold>Advanced Playtime</bold> <dark_gray>| <gray>Befehle'
+  entries:
+    - '<aqua>/playtime gui <dark_gray>- <gray>Belohnungsmenue oeffnen'
+    - '<aqua>/playtime reward <dark_gray>- <gray>Belohnungen ansehen oder abholen'
+    - '<aqua>/playtime check [spieler] <dark_gray>- <gray>Spielzeit pruefen'
+    - '<aqua>/playtime top [seite] <dark_gray>- <gray>Bestenliste anzeigen'
+  admin-entries:
+    - '<red>/playtime editor <dark_gray>- <gray>Interaktiven Belohnungs-Editor oeffnen'
+    - '<red>/playtime set|add|remove <spieler> <zeit> <dark_gray>- <gray>Spielzeit aendern'
+    - '<red>/playtime reset <spieler|all> <dark_gray>- <gray>Daten zuruecksetzen'
+    - '<red>/playtime afk [spieler] <dark_gray>- <gray>AFK-Status pruefen'
+    - '<red>/playtime migrate <yaml|sqlite|mysql> <dark_gray>- <gray>Speicher migrieren'
+    - '<red>/playtime reload <dark_gray>- <gray>Konfiguration neu laden'
